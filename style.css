@@ -124,11 +124,20 @@
   padding: 26px 0 30px;
   border-bottom: 3px solid var(--ece-primary);
 }
+.ece-hero-photo {
+  /* <figure> carries a default 40px side margin, which squeezes the
+     photograph into a narrower box and crops it. Reset it so the frame
+     is the full 225px the grid column allows. */
+  margin: 0;
+}
 .ece-hero-photo img {
   width: 225px;
   height: 300px;
-  object-fit: cover;
+  /* the source photograph is 630 x 840, so a 225 x 300 frame is the same
+     shape: "contain" shows the whole picture with nothing cropped */
+  object-fit: contain;
   object-position: center top;
+  background: var(--ece-tint);
   border: 1px solid var(--ece-line);
   border-radius: var(--ece-radius);
   display: block;
@@ -383,8 +392,10 @@
 }
 .ece-photo-grid img { display: block; width: 100%; height: 150px; object-fit: cover; }
 /* certificates are documents: show them whole rather than cropping them */
-.ece-photo-grid.ece-docs { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.ece-photo-grid.ece-docs { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
 .ece-photo-grid.ece-docs img { height: 150px; object-fit: contain; background: #ffffff; }
+.ece-photo-grid a { display: block; line-height: 0; }
+.ece-photo-grid a:hover img { outline: 2px solid var(--ece-primary-2); }
 .ece-photo-grid figcaption {
   font-size: 12px;
   color: var(--ece-muted);
@@ -439,7 +450,7 @@
 @media (max-width: 700px) {
   .ece-page { padding: 4px 16px 36px; }
   .ece-hero { grid-template-columns: 1fr; }
-  .ece-hero-photo img { width: 170px; height: 220px; }
+  .ece-hero-photo img { width: 170px; height: 227px; }
   .ece-page h1 { font-size: 25px; }
   .ece-page h2 { font-size: 20px; }
 }
@@ -513,8 +524,8 @@
   .ece-evidence { padding: 8pt 10pt; margin: 8pt 0; }
   .ece-photo-grid { gap: 10px; margin: 8pt 0; }
   .ece-photo-grid img { height: 110px; }
-  .ece-photo-grid.ece-docs { grid-template-columns: repeat(4, 1fr); gap: 6pt; }
-  .ece-photo-grid.ece-docs img { height: 100px; object-fit: contain; }
+  .ece-photo-grid.ece-docs { grid-template-columns: repeat(5, 1fr); gap: 6pt; }
+  .ece-photo-grid.ece-docs img { height: 88px; object-fit: contain; }
   .ece-photo-grid.ece-docs figcaption { font-size: 8pt; padding: 3pt 4pt; }
   .ece-photo-grid figcaption { font-size: 9.5pt; padding: 4pt 6pt; }
   .ece-entry, .ece-card, .ece-goal, .ece-narrative, .ece-believe {
