@@ -801,3 +801,6 @@ body {
 /* activity photos: larger than the thumbnail grid */
 .ece-photo-grid.ece-activity { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 .ece-photo-grid.ece-activity img { height: auto; aspect-ratio: 4 / 3; }
+
+/* Weebly only: darker mentor comments (the theme paints quotes light grey). */
+.wcustomhtml blockquote, .wcustomhtml blockquote p { color: #1d2530; }
