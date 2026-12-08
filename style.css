@@ -754,3 +754,19 @@ body {
   .ece-page .ece-banner .ece-subtitle { color: var(--ece-muted); margin: 0; max-width: none; }
   .ece-actions { display: none; }
 }
+
+/* ---------- SMART breakdown ---------- */
+
+.ece-smart {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 16px;
+  margin: 0 0 18px;
+  padding: 12px 16px;
+  background: var(--ece-tint);
+  border-radius: var(--ece-radius);
+  font-size: 14px;
+}
+.ece-smart dt { font-weight: 700; color: var(--ece-primary); }
+.ece-smart dd { margin: 0; }
+@media print { .ece-smart { font-size: 9.5pt; padding: 6pt 9pt; margin-bottom: 8pt; } }
