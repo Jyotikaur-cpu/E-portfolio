@@ -797,3 +797,7 @@ body {
 /* Weebly only: darker menu names (the theme paints them pale grey). */
 :where(body.wsite-theme-light) .nav ul li a,
 :where(body.wsite-theme-light) #wsite-menus .wsite-menu li a { color: #4a5560; }
+
+/* activity photos: larger than the thumbnail grid */
+.ece-photo-grid.ece-activity { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.ece-photo-grid.ece-activity img { height: auto; aspect-ratio: 4 / 3; }
