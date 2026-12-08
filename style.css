@@ -804,3 +804,7 @@ body {
 
 /* Weebly only: darker mentor comments (the theme paints quotes light grey). */
 .wcustomhtml blockquote, .wcustomhtml blockquote p { color: #1d2530; }
+
+/* single learning story photo: show it whole */
+.ece-photo-grid.ece-story-photo { grid-template-columns: minmax(0, 420px); }
+.ece-photo-grid.ece-story-photo img { height: auto; }
