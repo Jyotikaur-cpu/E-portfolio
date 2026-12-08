@@ -15,9 +15,9 @@ It is published with GitHub Pages at <https://jyotikaur-cpu.github.io/E-portfoli
 | Curriculum and Pedagogy | `curriculum.html` | Pedagogical documentation, learning story, two responsive inclusive plans, three meaningful artifacts with reflective narratives, and the resources used in practice |
 | Continuous Professional Learning | `continuous-professional-learning.html` | Five S.M.A.R.T. goals with strategies for children, families, colleagues, communities and the environment |
 
-References are listed in APA 7th edition style at the end of the Curriculum and
-Pedagogy page. The full reference list is kept there so that the Curriculum and
-Pedagogy page stands as one complete piece of work.
+References are listed in APA 7th edition style on the References page (`references.html`).
+Curriculum and Pedagogy has sub-pages for documentation, the learning story, plans,
+artifacts and resources.
 
 ## Statement of originality and confidentiality
 

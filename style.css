@@ -118,7 +118,7 @@
 
 .ece-hero {
   display: grid;
-  grid-template-columns: 340px 1fr;
+  grid-template-columns: 300px 1fr;
   gap: 34px;
   align-items: start;
   padding: 26px 0 30px;
@@ -127,13 +127,13 @@
 .ece-hero-photo {
   /* <figure> carries a default 40px side margin, which squeezes the
      photograph into a narrower box and crops it. Reset it so the frame
-     is the full 340px the grid column allows. */
+     is the full 300px the grid column allows. */
   margin: 0;
 }
 .ece-hero-photo img {
-  width: 340px;
-  height: 453px;
-  /* the source photograph is 630 x 840, so a 340 x 453 frame is the same
+  width: 300px;
+  height: 400px;
+  /* the source photograph is 900 x 1200, so a 300 x 400 frame is the same
      shape: "contain" shows the whole picture with nothing cropped */
   object-fit: contain;
   object-position: center top;
@@ -450,7 +450,7 @@
 @media (max-width: 700px) {
   .ece-page { padding: 4px 16px 36px; }
   .ece-hero { grid-template-columns: 1fr; }
-  .ece-hero-photo img { width: 100%; max-width: 340px; height: auto; margin: 0 auto; }
+  .ece-hero-photo img { width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
   .ece-page h1 { font-size: 25px; }
   .ece-page h2 { font-size: 20px; }
 }
@@ -674,4 +674,83 @@ body {
     margin-top: 10pt;
   }
   .ece-colophon { display: none; }
+}
+
+/* ---------- page banner ---------- */
+
+.ece-banner {
+  margin: -8px -22px 28px;
+  padding: 40px 30px 34px;
+  text-align: center;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(255,255,255,.16) 0 90px, transparent 91px),
+    radial-gradient(circle at 88% 85%, rgba(255,255,255,.12) 0 130px, transparent 131px),
+    linear-gradient(120deg, var(--ece-primary), var(--ece-primary-2) 62%, var(--ece-accent));
+  border-radius: var(--ece-radius) var(--ece-radius) 0 0;
+}
+.ece-page .ece-banner h1 { color: #ffffff; font-size: 38px; }
+.ece-banner .ece-kicker { color: #ffffff; opacity: .9; }
+.ece-page .ece-banner .ece-subtitle { color: #ffffff; background: transparent; margin: 6px auto 0; max-width: 640px; }
+
+/* ---------- curriculum drop-down ---------- */
+
+.ece-has-sub { position: relative; }
+.ece-sub {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -12px;
+  min-width: 240px;
+  padding: 6px 0;
+  background: var(--ece-primary);
+  box-shadow: 0 6px 14px rgba(29,37,48,.25);
+  border-radius: 0 0 var(--ece-radius) var(--ece-radius);
+  z-index: 60;
+}
+.ece-has-sub:hover .ece-sub, .ece-has-sub:focus-within .ece-sub { display: block; }
+.ece-site-nav a.ece-sub-link { display: block; margin: 0; padding: 7px 14px; font-size: 14px; }
+.ece-site-nav a.ece-sub-link.is-active { font-weight: 700; background: rgba(255,255,255,.14); }
+
+/* ---------- curriculum tiles and buttons ---------- */
+
+.ece-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin: 20px 0; }
+.ece-page a.ece-tile {
+  display: block;
+  padding: 20px;
+  border: 1px solid var(--ece-line);
+  border-top: 5px solid var(--ece-primary-2);
+  border-radius: var(--ece-radius);
+  background: var(--ece-tint);
+  color: var(--ece-ink);
+  text-decoration: none;
+}
+.ece-page a.ece-tile:hover { border-top-color: var(--ece-accent); }
+.ece-tile strong { display: block; color: var(--ece-primary); margin-bottom: 6px; }
+.ece-tile span { font-size: 14px; color: var(--ece-muted); }
+.ece-page a.ece-button {
+  display: inline-block;
+  margin: 0 10px 8px 0;
+  padding: 9px 18px;
+  border-radius: 6px;
+  border: 2px solid var(--ece-primary);
+  background: var(--ece-primary);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+}
+.ece-page a.ece-button-alt { background: #ffffff; color: var(--ece-primary); }
+
+@media screen and (max-width: 700px) {
+  .ece-banner { margin: -8px -16px 20px; padding: 28px 18px 24px; }
+  .ece-page .ece-banner h1 { font-size: 27px; }
+}
+
+@media print {
+  .ece-banner { margin: 0 0 8pt; padding: 0; text-align: left; background: none; color: var(--ece-ink); }
+  .ece-page .ece-banner h1 { color: var(--ece-primary); font-size: 19pt; }
+  .ece-banner .ece-kicker { color: var(--ece-accent); }
+  .ece-page .ece-banner .ece-subtitle { color: var(--ece-muted); margin: 0; max-width: none; }
+  .ece-actions { display: none; }
 }
