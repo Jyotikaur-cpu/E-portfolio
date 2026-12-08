@@ -790,3 +790,6 @@ body {
   .ece-role { padding: 0; background: none; }
   .ece-poster { max-width: 230px; margin: 8pt auto; }
 }
+
+/* Weebly only: its theme paints every link pale grey. */
+.wcustomhtml a:where(:not([class])) { color: var(--ece-primary); }
