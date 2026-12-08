@@ -770,3 +770,23 @@ body {
 .ece-smart dt { font-weight: 700; color: var(--ece-primary); }
 .ece-smart dd { margin: 0; }
 @media print { .ece-smart { font-size: 9.5pt; padding: 6pt 9pt; margin-bottom: 8pt; } }
+
+/* ---------- homepage role badge and vision board ---------- */
+
+.ece-role {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 5px 18px;
+  border-radius: 999px;
+  background: #ffe08a;
+  color: #1d2530;
+  font-weight: 700;
+  font-size: 15px;
+}
+.ece-poster { margin: 22px auto; max-width: 520px; text-align: center; }
+.ece-poster img { display: block; width: 100%; border: 1px solid var(--ece-line); border-radius: var(--ece-radius); }
+.ece-poster figcaption { margin-top: 8px; font-size: 13px; color: var(--ece-muted); }
+@media print {
+  .ece-role { padding: 0; background: none; }
+  .ece-poster { max-width: 230px; margin: 8pt auto; }
+}
