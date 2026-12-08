@@ -10,7 +10,7 @@ It is published with GitHub Pages at <https://jyotikaur-cpu.github.io/E-portfoli
 | Page | File | What it covers |
 | --- | --- | --- |
 | Homepage | `index.html` | Biography, professional goals, talents and interests, land acknowledgement |
-| Cover Letter & Resume | `cover-letter-resume.html` | Cover letter and professional resume, certifications and training |
+| Resume | `cover-letter-resume.html` | Professional resume, certifications and training |
 | Philosophy of Teaching and Learning | `philosophy.html` | My teaching philosophy and the five "I believe" statements that shape my practice |
 | Curriculum and Pedagogy | `curriculum.html` | Pedagogical documentation, learning story, two responsive inclusive plans, three meaningful artifacts with reflective narratives, and the resources used in practice |
 | Continuous Professional Learning | `continuous-professional-learning.html` | Five S.M.A.R.T. goals with strategies for children, families, colleagues, communities and the environment |

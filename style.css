@@ -118,7 +118,7 @@
 
 .ece-hero {
   display: grid;
-  grid-template-columns: 225px 1fr;
+  grid-template-columns: 340px 1fr;
   gap: 34px;
   align-items: start;
   padding: 26px 0 30px;
@@ -127,13 +127,13 @@
 .ece-hero-photo {
   /* <figure> carries a default 40px side margin, which squeezes the
      photograph into a narrower box and crops it. Reset it so the frame
-     is the full 225px the grid column allows. */
+     is the full 340px the grid column allows. */
   margin: 0;
 }
 .ece-hero-photo img {
-  width: 225px;
-  height: 300px;
-  /* the source photograph is 630 x 840, so a 225 x 300 frame is the same
+  width: 340px;
+  height: 453px;
+  /* the source photograph is 630 x 840, so a 340 x 453 frame is the same
      shape: "contain" shows the whole picture with nothing cropped */
   object-fit: contain;
   object-position: center top;
@@ -450,9 +450,14 @@
 @media (max-width: 700px) {
   .ece-page { padding: 4px 16px 36px; }
   .ece-hero { grid-template-columns: 1fr; }
-  .ece-hero-photo img { width: 170px; height: 227px; }
+  .ece-hero-photo img { width: 100%; max-width: 340px; height: auto; margin: 0 auto; }
   .ece-page h1 { font-size: 25px; }
   .ece-page h2 { font-size: 20px; }
+}
+
+@media screen and (min-width: 701px) and (max-width: 860px) {
+  .ece-hero { grid-template-columns: 280px 1fr; }
+  .ece-hero-photo img { width: 280px; height: 373px; }
 }
 
 /* ---------- print: a grader may print the portfolio ---------- */
@@ -633,6 +638,11 @@ body {
   .ece-nav-brand { font-size: 14px; }
   .ece-site-nav a.ece-nav-link { font-size: 13px; }
   .ece-page { margin: 14px auto 34px; }
+}
+
+@media screen and (min-width: 701px) and (max-width: 860px) {
+  .ece-hero { grid-template-columns: 280px 1fr; }
+  .ece-hero-photo img { width: 280px; height: 373px; }
 }
 
 /* ---------- print: the platform nav never prints ---------- */
