@@ -793,3 +793,7 @@ body {
 
 /* Weebly only: its theme paints every link pale grey. */
 .wcustomhtml a:where(:not([class])) { color: var(--ece-primary); }
+
+/* Weebly only: darker menu names (the theme paints them pale grey). */
+:where(body.wsite-theme-light) .nav ul li a,
+:where(body.wsite-theme-light) #wsite-menus .wsite-menu li a { color: #4a5560; }
